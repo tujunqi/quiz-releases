@@ -1,9 +1,9 @@
 {
-  "ver": "1.82",
-  "tag": "v1.82",
-  "apk": "dist/quiz-v1.82.apk",
-  "name": "quiz-v1.82.apk",
-  "size": 1176053,
+  "ver": "1.83",
+  "tag": "v1.83",
+  "apk": "dist/quiz-v1.83.apk",
+  "name": "quiz-v1.83.apk",
+  "size": 1196533,
   "published": "2026-11-30",
-  "notes": "修复了主题切换失效的问题。"
+  "notes": "新增数据结构「图」章节，修复了一些已知的问题。"
 }
