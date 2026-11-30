@@ -1,9 +1,9 @@
 {
-  "ver": "1.81",
-  "tag": "v1.81",
-  "apk": "dist/quiz-v1.81.apk",
-  "name": "quiz-v1.81.apk",
+  "ver": "1.82",
+  "tag": "v1.82",
+  "apk": "dist/quiz-v1.82.apk",
+  "name": "quiz-v1.82.apk",
   "size": 1176053,
-  "published": "2026-11-29",
-  "notes": "修复了一些已知的问题。"
+  "published": "2026-11-30",
+  "notes": "修复了主题切换失效的问题。"
 }
