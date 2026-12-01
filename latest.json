@@ -1,9 +1,9 @@
 {
-  "ver": "1.83",
-  "tag": "v1.83",
-  "apk": "dist/quiz-v1.83.apk",
-  "name": "quiz-v1.83.apk",
-  "size": 1196533,
-  "published": "2026-11-30",
-  "notes": "新增数据结构「图」章节，修复了一些已知的问题。"
+  "ver": "1.84",
+  "tag": "v1.84",
+  "apk": "dist/quiz-v1.84.apk",
+  "name": "quiz-v1.84.apk",
+  "size": 1208821,
+  "published": "2026-12-01",
+  "notes": "模拟考卷面按真实考试调整，修复了一些已知的问题。"
 }
