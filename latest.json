@@ -1,9 +1,9 @@
 {
-  "ver": "1.84",
-  "tag": "v1.84",
-  "apk": "dist/quiz-v1.84.apk",
-  "name": "quiz-v1.84.apk",
+  "ver": "1.85",
+  "tag": "v1.85",
+  "apk": "dist/quiz-v1.85.apk",
+  "name": "quiz-v1.85.apk",
   "size": 1208821,
   "published": "2026-12-01",
-  "notes": "模拟考卷面按真实考试调整，修复了一些已知的问题。"
+  "notes": "修复考试误判与学习时长统计。"
 }
