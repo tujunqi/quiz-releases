@@ -1,9 +1,9 @@
 {
-  "ver": "1.85",
-  "tag": "v1.85",
-  "apk": "dist/quiz-v1.85.apk",
-  "name": "quiz-v1.85.apk",
-  "size": 1208821,
-  "published": "2026-12-01",
-  "notes": "修复考试误判与学习时长统计。"
+ "ver": "1.86",
+ "tag": "v1.86",
+ "apk": "dist/quiz-v1.86.apk",
+ "name": "quiz-v1.86.apk",
+ "size": 1212917,
+ "published": "2026-12-02",
+ "notes": "修复模拟考成绩丢失，新增考后原卷回看与错题本主观题作答，微观题型校准。"
 }
