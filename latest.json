@@ -1,9 +1,9 @@
 {
-  "ver": "1.89",
-  "tag": "v1.89",
-  "apk": "dist/quiz-v1.89.apk",
-  "name": "quiz-v1.89.apk",
+  "ver": "1.90",
+  "tag": "v1.90",
+  "apk": "dist/quiz-v1.90.apk",
+  "name": "quiz-v1.90.apk",
   "size": 1151550,
   "published": "2026-12-05",
-  "notes": "统计学按期末考点重构，学习时长计入统计，修复了一些已知问题。"
+  "notes": "紧急修改了部分题目解析错误问题"
 }
