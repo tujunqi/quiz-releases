@@ -1,9 +1,9 @@
-{
-  "ver": "1.90",
-  "tag": "v1.90",
-  "apk": "dist/quiz-v1.90.apk",
-  "name": "quiz-v1.90.apk",
-  "size": 1151550,
-  "published": "2026-12-05",
-  "notes": "紧急修改了部分题目解析错误问题"
+﻿{
+  "ver": "1.91",
+  "tag": "v1.91",
+  "apk": "dist/quiz-v1.91.apk",
+  "name": "quiz-v1.91.apk",
+  "size": 1163838,
+  "published": "2026-12-06",
+  "notes": "优化了部分题目的答案与图像。"
 }
