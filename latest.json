@@ -1,9 +1,1 @@
-{
-  "ver": "1.92",
-  "tag": "v1.92",
-  "apk": "dist/quiz-v1.92.apk",
-  "name": "quiz-v1.92.apk",
-  "size": 1188414,
-  "published": "2026-12-14",
-  "notes": "数据结构按期末卷重构题型与重点，并修复模拟考若干问题。"
-}
+{"ver": "1.93", "tag": "v1.93", "apk": "dist/quiz-v1.93.apk", "name": "quiz-v1.93.apk", "size": 1237722, "published": "2026-12-17", "notes": "数据结构按考点重构，新增会计学。"}
